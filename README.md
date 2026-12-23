@@ -26,7 +26,7 @@ Verilog HDL and digital logic design.
 | Full Adder | Completed |
 | 4-bit Adder | Completed |
 | Multiplexer | To Do |
-| Flip-Flops | To Do |
+| Flip-Flops | Completed |
 | Counters | To Do |
 | FSM Design | To Do |
 
