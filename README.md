@@ -27,7 +27,7 @@ Verilog HDL and digital logic design.
 | 4-bit Adder | Completed |
 | Multiplexer | To Do |
 | Flip-Flops | Completed |
-| Counters | To Do |
+| 4 bit ripple carry counter | Completed |
 | FSM Design | To Do |
 
 ## Current Focus
